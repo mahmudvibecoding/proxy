@@ -7,7 +7,7 @@ Public lists of free proxies and free VPN configs, chosen by testing which of th
 | [lists.txt](lists.txt) | 31 lists of open proxies |
 | [vpn-lists.txt](vpn-lists.txt) | 22 lists of VPN configs |
 
-Both files have one link on each line. VPN Gate has a list of its own, see [below](#vpn-gate).
+Both files have one link on each line. [VPN Gate](#vpn-gate) and [Tor](#tor) have lists of their own, linked below.
 
 ## Open proxies
 
@@ -103,3 +103,14 @@ A service of the University of Tsukuba in Japan: VPN servers run by volunteers, 
 | <https://www.vpngate.net/api/iphone/> | CSV with an OpenVPN file for each server |
 
 They don't open from every country; through a proxy or VPN in another one they do. Both show the same servers, about 100 at a time. Which ones depends on the visitor's IP address and changes slowly: 13 addresses got about 900 different servers in one minute. Asked from many addresses on 27 and 28 December 2026, and together with the list in the client program, they gave 7,764 different servers. About 2,700 of them worked in the afternoon of 28 December.
+
+## Tor
+
+The exit servers of the [Tor](https://www.torproject.org/) network. The Tor Project publishes them itself:
+
+| Link | What it gives |
+|---|---|
+| <https://check.torproject.org/torbulkexitlist> | the exit addresses, one on each line |
+| <https://check.torproject.org/exit-addresses> | the same addresses with the ID (fingerprint) of each exit server |
+
+Both had 1,341 addresses on 28 December 2026, and 1,308 exits worked. They aren't proxies to connect to directly: the Tor program leads to them, and its `ExitNodes` setting picks one by ID or address. The links don't open from every country; through a proxy or VPN in another one they do.
