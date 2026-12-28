@@ -1,10 +1,21 @@
 # proxy
 
-31 public lists of free proxies. Together they hold nearly every working proxy found in GitHub's list files.
+Public lists of free proxies and free VPN configs, chosen by testing which of them hold what works.
+
+| File | Lists |
+|---|---|
+| [lists.txt](lists.txt) | 31 lists of open proxies |
+| [vpn-lists.txt](vpn-lists.txt) | 22 lists of VPN configs |
+
+Both files have one link on each line.
+
+## Open proxies
+
+These 31 lists together hold nearly every working proxy found in GitHub's list files.
 
 2,661 list files on GitHub were scored by how many of their entries worked in tests on 27 and 28 December 2026. The best 1,048 held 11,858 working proxies, and 11,842 of them are in these 31 files; the first two alone hold 10,385. In the afternoon of 28 December, 8,069 of the 8,295 proxies that worked at that time were in them.
 
-[lists.txt](lists.txt) has the links, one on each line. They lead to the owners' own files: 23 of the 31 had new contents half a day after the comparison. Most files hold `address:port` or `protocol://address:port` on each line, some are CSV or JSON.
+The links lead to the owners' own files: 23 of the 31 had new contents half a day after the comparison. Most files hold `address:port` or `protocol://address:port` on each line, some are CSV or JSON.
 
 - **Entries**: addresses in the file
 - **Working**: entries through which an HTTPS page had opened in the tests
@@ -43,3 +54,41 @@
 | 29 | [NiREvil/vless](https://raw.githubusercontent.com/NiREvil/vless/e9910e138443ea87419873a1045802c56e336b76/sub/country_proxies/02_proxies.csv)<br>`sub/country_proxies/02_proxies.csv` (older version, doesn't change) | 4,421 | 247 | 3 |
 | 30 | [ebrahimelasid-eg/elite-proxy-intelligence](https://raw.githubusercontent.com/ebrahimelasid-eg/elite-proxy-intelligence/main/docs/data/results.json)<br>`docs/data/results.json` | 6,334 | 1,266 | 3 |
 | 31 | [LiMingda-101212/Proxy-Pool-Actions](https://raw.githubusercontent.com/LiMingda-101212/Proxy-Pool-Actions/main/proxies.csv)<br>`proxies.csv` | 16,786 | 2,910 | 3 |
+
+## VPN configs
+
+776 public lists of free VPN configs (VLESS, VMess, Shadowsocks, Trojan, Hysteria 2 and others) were read on 28 December 2026 and compared with the configs that worked that day. Those led to 3,157 different exit addresses. These 22 lists lead to 3,017 of them (96%) and hold 32,931 configs. The first two alone lead to 2,603.
+
+Only files with fixed names and up to 3,000 configs were taken. The ones on GitHub had all changed within the week before. 15 of the files have one config link on each line, 7 are the same in base64.
+
+One large list leads to 3,028 exit addresses by itself, but holds 90,589 configs: [Egor09390/v2ray-all-authors-sub](https://raw.githubusercontent.com/Egor09390/v2ray-all-authors-sub/main/all_16_direct.txt), `all_16_direct.txt`.
+
+- **Configs**: different ones in the file, by server, port and key
+- **Working**: configs that lead to an exit address that worked that day
+- **Exits**: different exit addresses they lead to
+- **New**: exit addresses that no list above has
+
+| # | List | Configs | Working | Exits | New |
+|--:|---|--:|--:|--:|--:|
+| 1 | [sub.foxdetector.com](https://sub.foxdetector.com/en/protocol/shadowsocks/v2ray.txt)<br>`en/protocol/shadowsocks/v2ray.txt` | 2,112 | 2,081 | 1,940 | 1,940 |
+| 2 | [sub.foxdetector.com](https://sub.foxdetector.com/en/protocol/vless/v2ray.txt)<br>`en/protocol/vless/v2ray.txt` | 2,674 | 2,003 | 1,601 | 663 |
+| 3 | [0xRadikal/Free-v2ray-Configs](https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/vmess.txt)<br>`protocols/vmess.txt` | 1,623 | 1,392 | 962 | 131 |
+| 4 | [morpheusadam/v2ray-config](https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/hysteria2.txt)<br>`subs/bundles/hysteria2.txt` | 1,842 | 107 | 97 | 85 |
+| 5 | [3inker/v2ray-subscription](https://raw.githubusercontent.com/3inker/v2ray-subscription/main/subs/all_not_ru.txt)<br>`subs/all_not_ru.txt` | 953 | 573 | 478 | 53 |
+| 6 | [Fakeonomics/libre-configs](https://raw.githubusercontent.com/Fakeonomics/libre-configs/main/special/anchor)<br>`special/anchor` | 2,138 | 1,694 | 1,053 | 24 |
+| 7 | [sub.foxdetector.com](https://sub.foxdetector.com/en/protocol/trojan/v2ray.txt)<br>`en/protocol/trojan/v2ray.txt` | 42 | 27 | 22 | 21 |
+| 8 | [gfpcom/free-proxy-list (wiki)](https://raw.githubusercontent.com/wiki/gfpcom/free-proxy-list/lists/hy2.txt)<br>`lists/hy2.txt` | 2,070 | 104 | 94 | 16 |
+| 9 | [kofukuDESU/cautious-memory](https://raw.githubusercontent.com/kofukuDESU/cautious-memory/main/ALIVE/working.txt)<br>`ALIVE/working.txt` | 2,711 | 2,507 | 1,391 | 14 |
+| 10 | [vless.svinakraft.workers.dev](https://vless.svinakraft.workers.dev/vmess.txt)<br>`vmess.txt` | 857 | 848 | 640 | 9 |
+| 11 | [MustafaBaqer/VestraNet-Nodes](https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt)<br>`subscriptions/mix-base64.txt` | 1,981 | 306 | 229 | 9 |
+| 12 | [kilib1k/Sabkivpnfree](https://raw.githubusercontent.com/kilib1k/Sabkivpnfree/main/subscription.txt)<br>`subscription.txt` | 492 | 340 | 308 | 8 |
+| 13 | [wuqb2i4f/xray-config-toolkit](https://raw.githubusercontent.com/wuqb2i4f/xray-config-toolkit/main/output/base64/mix-uri)<br>`output/base64/mix-uri` | 149 | 106 | 88 | 7 |
+| 14 | [cbusifabcap/daily_free_vpn](https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/main/Z.txt)<br>`Z.txt` | 2,969 | 2,921 | 1,812 | 6 |
+| 15 | [splatedk-web/vless-splate-configs-country](https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/vless.txt)<br>`subscriptions/vless.txt` | 120 | 51 | 47 | 5 |
+| 16 | [arsalan-codes/configx2ray-singbox](https://raw.githubusercontent.com/arsalan-codes/configx2ray-singbox/main/dist/links.txt)<br>`dist/links.txt` | 189 | 106 | 99 | 4 |
+| 17 | [vless.svinakraft.workers.dev](https://vless.svinakraft.workers.dev/vless.txt)<br>`vless.txt` | 926 | 886 | 821 | 4 |
+| 18 | [shadowmere.xyz](https://shadowmere.xyz/api/b64sub/)<br>`api/b64sub/` | 1,959 | 1,933 | 1,858 | 4 |
+| 19 | [Faer888/node-aggregator](https://raw.githubusercontent.com/Faer888/node-aggregator/main/sub-base64.txt)<br>`sub-base64.txt` | 2,166 | 1,463 | 1,037 | 4 |
+| 20 | [AmazingCoderA/PypsCFG](https://raw.githubusercontent.com/AmazingCoderA/PypsCFG/main/output/BlackList.txt)<br>`output/BlackList.txt` | 2,997 | 648 | 406 | 4 |
+| 21 | [morpheusadam/v2ray-config](https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/verified.txt)<br>`subs/bundles/verified.txt` | 499 | 466 | 455 | 3 |
+| 22 | [sub.foxdetector.com](https://sub.foxdetector.com/en/protocol/vmess/v2ray.txt)<br>`en/protocol/vmess/v2ray.txt` | 1,462 | 1,452 | 1,015 | 3 |
