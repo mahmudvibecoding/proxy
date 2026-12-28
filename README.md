@@ -102,4 +102,4 @@ A service of the University of Tsukuba in Japan: VPN servers run by volunteers, 
 | <https://www.vpngate.net/en/> | web page with address and ports for OpenVPN, SoftEther, L2TP and SSTP |
 | <https://www.vpngate.net/api/iphone/> | CSV with an OpenVPN file for each server |
 
-Both show the same servers, about 100 at a time. Which ones depends on the visitor's IP address and changes slowly: 13 addresses got about 900 different servers in one minute. Asked from many addresses on 27 and 28 December 2026, and together with the list in the client program, they gave 7,764 different servers. About 2,700 of them worked in the afternoon of 28 December.
+They don't open from every country; through a proxy or VPN in another one they do. Both show the same servers, about 100 at a time. Which ones depends on the visitor's IP address and changes slowly: 13 addresses got about 900 different servers in one minute. Asked from many addresses on 27 and 28 December 2026, and together with the list in the client program, they gave 7,764 different servers. About 2,700 of them worked in the afternoon of 28 December.
